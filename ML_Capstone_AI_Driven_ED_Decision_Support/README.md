@@ -59,6 +59,27 @@ The project is framed as a simulated request from a hospital's **Decision Suppor
 
 ---
 
+## From a dataset to a real hospital decision
+
+This is not a model trained for a score. It is a working answer to a real operational problem, tested on **real future patients** the model had never seen.
+
+| The hospital's real problem | What our solution delivers |
+|---|---|
+| Beds are requested only after the doctor decides, so patients wait in a crowded ED | An admission probability **at the end of triage**, before any decision is made: **87% of real admissions flagged** (7,583 of 8,696) on 2021 patients |
+| Management cannot see tomorrow's ward demand | A **daily admission forecast** with an average error of **about 4 admissions per day** (Solution 2) |
+| Staff do not know which patient groups need beds most | **Four patient pathways**, found without the target: referred visits are admitted **76%** of the time, low-urgency visits only **15%** |
+| Hospital data is messy and changes over time | We **found a broken admission label** (Aug 2021), **measured the COVID-19 shift**, and showed when and why the model weakens, so the hospital knows when to retrain |
+| A black-box model cannot be trusted in healthcare | Every decision is explained: feature reasons, error analysis by triage grade, age and month, and clear limits |
+
+**What makes this solution stand out:**
+- **Tested like the real world:** trained on 2017 to 2020 and judged once on 2021, the way a hospital would actually use it
+- **Beats the baseline where it matters:** higher AUC (0.868 vs 0.853), higher PR-AUC (0.884 vs 0.860) and more admissions caught (recall 0.872 vs 0.846), with almost the same precision (0.812 vs 0.814)
+- **Fast enough for live use:** scores 14,842 visits in 0.14 seconds
+- **Honest about its weak spots:** low-urgency admissions and children are named as risks, with a plan to fix them
+- **Two independent solutions** that reach the same conclusion, which makes the result stronger
+
+---
+
 ## Highlights
 
 | | |
