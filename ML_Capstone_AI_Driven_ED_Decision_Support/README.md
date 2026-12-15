@@ -18,6 +18,11 @@
 </p>
 
 <p align="center">
+  <a href="https://kbkzarea.github.io/ED-Admission-Prediction-AI/"><img src="https://img.shields.io/badge/▶%20LIVE%20DEMO-Try%20the%20model-E5484D?style=for-the-badge"></a>
+  <a href="https://github.com/kbkzarea/ED-Admission-Prediction-AI"><img src="https://img.shields.io/badge/Standalone%20repo-ED--Admission--Prediction--AI-181717?style=for-the-badge&logo=github"></a>
+</p>
+
+<p align="center">
   Machine Learning Capstone · Group 5 · AI Model Building &amp; Development Bootcamp, Tuwaiq Academy
 </p>
 
