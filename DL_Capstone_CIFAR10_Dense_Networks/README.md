@@ -178,6 +178,29 @@ Most mistakes are brown animals on green backgrounds, or vehicles with similar s
 
 ---
 
+## Extra experiment: can a tuned Shallow model beat Medium?
+
+Before tuning, Shallow (one layer of 512) had a slightly better validation loss than Medium, but Medium was selected. To check that decision, a separate notebook ([`CIFAR10_Shallow_Tuning_Kureym_Alzarea.ipynb`](CIFAR10_Shallow_Tuning_Kureym_Alzarea.ipynb)) tunes **Shallow only**, with the same rules and the same final recipe: learning rate, batch size, width (512 / 1024 / 2048), dropout and ReduceLROnPlateau, one change at a time, then EarlyStopping up to 100 epochs.
+
+<img src="images/11_tuned_shallow_final_curves.png" alt="Tuned Shallow final learning curves" width="100%">
+
+| | Tuned Shallow | Final Medium |
+|---|---|---|
+| Architecture | 1 x 2048, Dropout 0.3 | 512 → 256 → 128, Dropout 0.2 |
+| Parameters | 6,313,994 | **1,738,890** |
+| Validation loss | 1.285 | **1.282** |
+| Validation accuracy | **56.3%** | 55.3% |
+| Train-val gap | 19.3% | **13.9%** |
+| Test accuracy | 55.2% | 55.1% |
+
+**Result: a tie on the test set.** Medium reaches the same accuracy with 3.6 times fewer parameters and a smaller gap, so the original choice stands.
+
+Two more lessons from this experiment:
+- **Tuning mattered more than architecture.** Shallow went from 48.0% to 56.3% validation accuracy, mostly from the learning rate (0.0001) and overfitting control. Making the layer 4 times wider added only about half a point.
+- **Both models stop at about 55% test accuracy**, which points to the ceiling of Dense networks on images.
+
+---
+
 ## Limitations and next step
 
 - **Dense networks ignore spatial structure.** Flattening the image throws away the neighbourhood of every pixel, which caps accuracy around 55%.
@@ -201,11 +224,13 @@ To run locally: `pip install -r requirements.txt`, then open the notebook with J
 ```
 DL_Capstone_CIFAR10_Dense_Networks/
 ├── CIFAR10_DL_Capstone_Kureym_Alzarea.ipynb   # Full notebook, 20 parts, every cell executed
+├── CIFAR10_Shallow_Tuning_Kureym_Alzarea.ipynb # Extra experiment: tuning the Shallow model only
 ├── README.md
 ├── requirements.txt
 ├── images/                                     # Key figures used in this README
 └── results/
-    └── experiment_tracking.csv                 # Every experiment: epochs, best epoch, losses, accuracies, gap
+    ├── experiment_tracking.csv                 # Every capstone experiment: epochs, best epoch, losses, accuracies, gap
+    └── shallow_tuning_tracking.csv             # Every experiment of the Shallow tuning notebook
 ```
 
 The notebook follows the 20 parts of the capstone brief: dataset understanding, data preparation, baseline, depth experiment, fair comparison, learning curves, architecture comparison, diagnosis, learning rate, batch size, optimizer, activation, regularization, batch normalization, ablation, final model, test evaluation, error analysis, experiment tracking, conclusion and reflection.
