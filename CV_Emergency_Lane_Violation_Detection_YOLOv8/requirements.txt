@@ -1,0 +1,7 @@
+ultralytics>=8.4
+gradio>=6.0
+opencv-python
+numpy
+pandas
+matplotlib
+pyyaml

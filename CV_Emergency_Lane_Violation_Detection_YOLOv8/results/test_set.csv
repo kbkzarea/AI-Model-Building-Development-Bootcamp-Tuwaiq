@@ -1,0 +1,2 @@
+model,precision,recall,mAP50,mAP50_95,mAP50_car,mAP50_emergency_lane
+E5 Batch 16,0.906,0.933,0.964,0.668,0.929,1.0
