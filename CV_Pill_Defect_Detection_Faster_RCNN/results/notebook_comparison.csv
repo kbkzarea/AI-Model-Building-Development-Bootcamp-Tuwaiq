@@ -1,0 +1,6 @@
+Experiment,Learning Rate,Trainable Parameters,Validation Performance (score),Validation mAP (scenes),Validation mAP (real),Best Epoch,Training Time (min)
+Feature Extraction,0.01,"16,404,766 (37.9%)",0.9197,0.942,0.8974,30 of 38,12.9
+"Partial Fine-Tuning (A, same rate)",0.01,"34,689,310 (80.2%)",0.931,0.9524,0.9096,8 of 16,6.8
+"Full Fine-Tuning (A, same rate)",0.01,"43,202,014 (99.9%)",0.9394,0.9761,0.9027,7 of 15,7.7
+"Partial Fine-Tuning (B, lower rate)",0.001,"34,689,310 (80.2%)",0.9202,0.9426,0.8978,6 of 14,5.9
+"Full Fine-Tuning (B, lower rate)",0.001,"43,202,014 (99.9%)",0.9355,0.9569,0.9142,8 of 16,8.2

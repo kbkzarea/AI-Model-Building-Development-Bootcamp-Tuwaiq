@@ -1,0 +1,16 @@
+Test set,Experiment,mAP,mAP50,Normal_precision,Normal_recall,Damaged_precision,Damaged_recall,Damaged_f1,Damaged_FN,Damaged_FP
+Real DC,Feature Extraction,0.91,1.0,1.0,1.0,1.0,1.0,1.0,0,0
+Real DC,"Full Fine-Tuning (A, same rate)",0.9053,1.0,0.8947,1.0,0.75,1.0,0.8571,0,1
+Real DC,"Full Fine-Tuning (B, lower rate)",0.8509,1.0,1.0,1.0,1.0,1.0,1.0,0,0
+Real DC,"Partial Fine-Tuning (A, same rate)",0.9331,1.0,1.0,1.0,0.75,1.0,0.8571,0,1
+Real DC,"Partial Fine-Tuning (B, lower rate)",0.9112,1.0,0.9444,1.0,1.0,1.0,1.0,0,0
+Real PharmaVision,Feature Extraction,0.7872,0.8274,0.6642,0.89,0.8571,0.78,0.8168,22,13
+Real PharmaVision,"Full Fine-Tuning (A, same rate)",0.8121,0.8408,0.5625,0.99,0.9024,0.74,0.8132,26,8
+Real PharmaVision,"Full Fine-Tuning (B, lower rate)",0.8031,0.8379,0.6,0.96,0.8605,0.74,0.7957,26,12
+Real PharmaVision,"Partial Fine-Tuning (A, same rate)",0.8498,0.885,0.735,0.86,0.8218,0.83,0.8259,17,18
+Real PharmaVision,"Partial Fine-Tuning (B, lower rate)",0.8001,0.8343,0.6769,0.88,0.8526,0.81,0.8308,19,14
+Synthetic scenes,Feature Extraction,0.9125,0.9346,0.7764,0.9464,0.9062,0.8366,0.87,83,44
+Synthetic scenes,"Full Fine-Tuning (A, same rate)",0.9651,0.971,0.808,0.9936,0.9714,0.8701,0.918,66,13
+Synthetic scenes,"Full Fine-Tuning (B, lower rate)",0.9419,0.9476,0.8107,0.9464,0.9148,0.8878,0.9011,57,42
+Synthetic scenes,"Partial Fine-Tuning (A, same rate)",0.9503,0.9626,0.8504,0.9635,0.953,0.878,0.9139,62,22
+Synthetic scenes,"Partial Fine-Tuning (B, lower rate)",0.9313,0.9469,0.796,0.9378,0.9046,0.8583,0.8808,72,46
