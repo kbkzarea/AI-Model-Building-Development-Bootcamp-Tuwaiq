@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <b>Group 3:</b> Kureym Alzarea · <a href="https://github.com/HassaanA1">Hassaan Masmali</a> · Salman Alhammad<br>AI Model Building &amp; Development Bootcamp, Tuwaiq Academy
+  <b>Group 3:</b> Kureym Alzarea · <a href="https://github.com/HassaanA1">Hassaan Masmali</a> · <a href="https://github.com/engalhammad/AI-Model-Building-Development-Bootcamp">Salman Alhammad</a><br>AI Model Building &amp; Development Bootcamp, Tuwaiq Academy
 </p>
 
 ---
